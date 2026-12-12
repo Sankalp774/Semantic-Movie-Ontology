@@ -1,5 +1,7 @@
 # Semantic Movie Ontology — Knowledge Graphs
 
+![Semantic-Movie-Ontology project poster](docs/artwork/project-poster.png)
+
 > **Created:** (2025-12-06)  
 > **Latest update:** (2026-07-22) — SPARQL query suite + knowledge-graph metrics report
 
